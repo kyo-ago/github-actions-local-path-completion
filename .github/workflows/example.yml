@@ -1,0 +1,16 @@
+name: Example Workflow
+
+on:
+  push:
+    branches: [ main ]
+
+jobs:
+  example-job:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v3
+
+      # Try typing "./" after "uses:" below to test the auto-completion
+      - uses: ./example-actions/my-action
+        with:
+          some-input: value

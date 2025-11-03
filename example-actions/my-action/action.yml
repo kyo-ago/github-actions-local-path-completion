@@ -1,0 +1,12 @@
+name: 'My Example Action'
+description: 'An example action for testing local path completion'
+inputs:
+  some-input:
+    description: 'An example input'
+    required: false
+    default: 'default-value'
+runs:
+  using: 'composite'
+  steps:
+    - run: echo "Hello from my-action with input ${{ inputs.some-input }}"
+      shell: bash
